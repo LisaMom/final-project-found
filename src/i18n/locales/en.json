@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "browse": "Browse Items",
+    "report": "Report Item",
+    "qa": "Community Q&A",
+    "profile": "Profile",
+    "dashboard": "Admin Dashboard",
+    "custody": "Staff Custody",
+    "moderation": "Moderation",
+    "login": "Sign In",
+    "register": "Register",
+    "logout": "Sign Out"
+  },
+  "hero": {
+    "badge": "Official ISTAD Campus Portal",
+    "title": "Lost Something at ISTAD?",
+    "subtitle": "Reconnect with your missing items. Our smart verification system ensures safe, verified returns for students, faculty, and institute visitors.",
+    "reportLost": "Report Lost Item",
+    "reportFound": "Report Found Item",
+    "searchPlaceholder": "Search by item name, model, color, or location..."
+  },
+  "stats": {
+    "totalReported": "Total Reported",
+    "returnedCount": "Successfully Returned",
+    "activeListings": "Active Listings",
+    "returnRate": "Return Success Rate"
+  },
+  "items": {
+    "lost": "LOST",
+    "found": "FOUND",
+    "verifiedISTAD": "ISTAD Verified",
+    "publicUser": "Public User",
+    "scopeISTAD": "ISTAD Campus",
+    "scopePublic": "Public / Off-Campus",
+    "category": "Category",
+    "location": "Location",
+    "dateReported": "Date Reported",
+    "status": "Status",
+    "claimItem": "Claim This Item",
+    "viewDetails": "View Details",
+    "possibleMatches": "Possible Matches Found",
+    "confidence": "Match Confidence",
+    "hiddenDetail": "Hidden Identifying Feature",
+    "hiddenDetailNotice": "Only the finder knows this detail. Describe it accurately to claim."
+  },
+  "qa": {
+    "boardTitle": "Community Help & Discussion Board",
+    "boardSubtitle": "Ask questions, share advice, and get answers from students and ISTAD staff.",
+    "askQuestion": "Ask Question",
+    "searchPlaceholder": "Search Q&A discussions by keyword or tag...",
+    "newest": "Newest",
+    "topVoted": "Top Voted",
+    "unanswered": "Unanswered",
+    "votes": "Votes",
+    "answers": "Answers",
+    "accepted": "Accepted Answer",
+    "markAccepted": "Mark as Accepted Answer",
+    "yourAnswer": "Your Answer",
+    "submitAnswer": "Post Your Answer",
+    "addComment": "Add a comment...",
+    "reputation": "Reputation Points"
+  },
+  "filter": {
+    "title": "Filter Items",
+    "allCategories": "All Categories",
+    "allTypes": "All Types",
+    "allScopes": "All Scopes",
+    "dateRange": "Date Range",
+    "search": "Search keywords",
+    "clearFilters": "Clear Filters",
+    "sortBy": "Sort By",
+    "newest": "Newest First",
+    "oldest": "Oldest First"
+  },
+  "claim": {
+    "modalTitle": "Verify Item Ownership",
+    "promptText": "To prevent false claims, please describe the secret identifying feature or details that prove this item belongs to you.",
+    "placeholder": "Example: Scratch on back of laptop, exact sticker placement, specific wallpaper, engraved name...",
+    "submit": "Submit Claim Request",
+    "attemptsRemaining": "Attempts remaining: ",
+    "lockedOut": "Maximum claim attempts exceeded for this item.",
+    "statusApproved": "Claim Approved! Contact details unhidden.",
+    "statusPending": "Claim pending finder verification.",
+    "statusRejected": "Claim rejected."
+  },
+  "auth": {
+    "welcomeBack": "Welcome back to ISTAD Lost & Found",
+    "createAccount": "Create an ISTAD Account",
+    "istadNotice": "Using an @istad.co email address grants automatic ISTAD Member status & verification badge.",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "role": "Account Role",
+    "signIn": "Sign In",
+    "register": "Create Account"
+  },
+  "admin": {
+    "title": "ISTAD Admin Control Center",
+    "analytics": "Platform Analytics",
+    "userManagement": "User Management",
+    "categoryManagement": "Category Management",
+    "exportData": "Export Records to CSV",
+    "totalUsers": "Registered Users",
+    "resolutionRate": "Resolution Rate"
+  },
+  "common": {
+    "loading": "Loading...",
+    "noResults": "No items found matching your criteria.",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "confirm": "Confirm",
+    "close": "Close"
+  }
+}
